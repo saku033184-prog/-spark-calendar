@@ -1,4 +1,4 @@
-const CACHE_NAME = "spark-calendar-v31";
+const CACHE_NAME = "spark-calendar-v33";
 const ASSETS = [
   "./",
   "./index.html",
